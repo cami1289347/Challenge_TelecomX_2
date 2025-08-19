@@ -20,8 +20,7 @@ Evaluación y Análisis: Se utilizaron métricas clave como la Exactitud (Accura
 
 Cómo Usar este Repositorio:
 
-Clona el repositorio: git clone [URL_DEL_REPOSITORIO]
-
+Clona el repositorio
 Abre el archivo TelecomX_LATAM2.ipynb en tu entorno de desarrollo (Jupyter, VS Code, Google Colab).
 Si en caso lo subas a Google Colab también tienes que subir en archivos el archivo df_estandarizado.csv
 Ejecuta las celdas secuencialmente para replicar el análisis completo.
